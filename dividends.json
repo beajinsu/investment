@@ -1,0 +1,192 @@
+{
+  "TLT": {
+    "price": 79.87,
+    "dividend_yield": "4.80%",
+    "dividend_rate": 3.5889999999999995,
+    "forward_dividend_rate": null,
+    "special_dividend": false,
+    "price_change_percent": "0.00%",
+    "real_time_yield": "4.49%"
+  },
+  "알트리아": {
+    "price": 79.28,
+    "dividend_yield": "5.76%",
+    "dividend_rate": 4.29,
+    "forward_dividend_rate": 4.44,
+    "special_dividend": false,
+    "price_change_percent": "2.79%",
+    "real_time_yield": "5.41%"
+  },
+  "버라이즌": {
+    "price": 48.45,
+    "dividend_yield": "5.97%",
+    "dividend_rate": 2.814,
+    "forward_dividend_rate": 2.83,
+    "special_dividend": false,
+    "price_change_percent": "2.15%",
+    "real_time_yield": "5.81%"
+  },
+  "리얼티 인컴": {
+    "price": 60.25,
+    "dividend_yield": "5.52%",
+    "dividend_rate": 3.2540000000000004,
+    "forward_dividend_rate": 3.29,
+    "special_dividend": false,
+    "price_change_percent": "1.09%",
+    "real_time_yield": "5.40%"
+  },
+  "화이자": {
+    "price": 28.86,
+    "dividend_yield": "6.07%",
+    "dividend_rate": 1.72,
+    "forward_dividend_rate": 1.72,
+    "special_dividend": false,
+    "price_change_percent": "1.91%",
+    "real_time_yield": "5.96%"
+  },
+  "KODEX 금융고배당": {
+    "price": 10025,
+    "dividend_yield": "N/A",
+    "dividend_rate": 1819,
+    "forward_dividend_rate": null,
+    "special_dividend": false,
+    "price_change_percent": "0.00%",
+    "real_time_yield": "18.14%"
+  },
+  "KODEX 200타겟": {
+    "price": 15650,
+    "dividend_yield": "N/A",
+    "dividend_rate": 3305,
+    "forward_dividend_rate": null,
+    "special_dividend": false,
+    "price_change_percent": "0.00%",
+    "real_time_yield": "21.12%"
+  },
+  "케이카": {
+    "price": 5090,
+    "dividend_yield": "3.80%",
+    "dividend_rate": 650,
+    "forward_dividend_rate": 200,
+    "special_dividend": false,
+    "price_change_percent": "-3.23%",
+    "real_time_yield": "12.77%"
+  },
+  "하나금융지주": {
+    "price": 124000,
+    "dividend_yield": "3.96%",
+    "dividend_rate": 4831,
+    "forward_dividend_rate": 4831,
+    "special_dividend": false,
+    "price_change_percent": "1.72%",
+    "real_time_yield": "3.90%"
+  },
+  "우리금융지주": {
+    "price": 31500,
+    "dividend_yield": "4.46%",
+    "dividend_rate": 1420,
+    "forward_dividend_rate": 1420,
+    "special_dividend": true,
+    "price_change_percent": "-1.10%",
+    "real_time_yield": "4.51%"
+  },
+  "삼성카드": {
+    "price": 42200,
+    "dividend_yield": "6.53%",
+    "dividend_rate": 2800,
+    "forward_dividend_rate": 2800,
+    "special_dividend": false,
+    "price_change_percent": "-1.63%",
+    "real_time_yield": "6.64%"
+  },
+  "현대차2우B": {
+    "price": 149500,
+    "dividend_yield": "6.69%",
+    "dividend_rate": 10100,
+    "forward_dividend_rate": 10100,
+    "special_dividend": false,
+    "price_change_percent": "-0.93%",
+    "real_time_yield": "6.76%"
+  },
+  "SK텔레콤": {
+    "price": 70200,
+    "dividend_yield": "4.67%",
+    "dividend_rate": 2490,
+    "forward_dividend_rate": 3320,
+    "special_dividend": false,
+    "price_change_percent": "-1.27%",
+    "real_time_yield": "3.55%"
+  },
+  "삼성화재우": {
+    "price": 371500,
+    "dividend_yield": "5.20%",
+    "dividend_rate": 19505,
+    "forward_dividend_rate": 19505,
+    "special_dividend": false,
+    "price_change_percent": "-0.93%",
+    "real_time_yield": "5.25%"
+  },
+  "BNK 금융지주": {
+    "price": 13000,
+    "dividend_yield": "6.17%",
+    "dividend_rate": 825,
+    "forward_dividend_rate": 825,
+    "special_dividend": false,
+    "price_change_percent": "-2.77%",
+    "real_time_yield": "6.35%"
+  },
+  "NH투자증권우": {
+    "price": 20600,
+    "dividend_yield": "6.41%",
+    "dividend_rate": 1350,
+    "forward_dividend_rate": 1350,
+    "special_dividend": false,
+    "price_change_percent": "-2.14%",
+    "real_time_yield": "6.55%"
+  },
+  "LG유플러스": {
+    "price": 14740,
+    "dividend_yield": "4.65%",
+    "dividend_rate": 680,
+    "forward_dividend_rate": 680,
+    "special_dividend": false,
+    "price_change_percent": "0.82%",
+    "real_time_yield": "4.61%"
+  },
+  "HD현대": {
+    "price": 128300,
+    "dividend_yield": "3.88%",
+    "dividend_rate": 5200,
+    "forward_dividend_rate": 5200,
+    "special_dividend": false,
+    "price_change_percent": "-4.25%",
+    "real_time_yield": "4.05%"
+  },
+  "KT": {
+    "price": 44350,
+    "dividend_yield": "5.45%",
+    "dividend_rate": 2400,
+    "forward_dividend_rate": 2400,
+    "special_dividend": false,
+    "price_change_percent": "0.80%",
+    "real_time_yield": "5.41%"
+  },
+  "삼성전자": {
+    "price": 188800,
+    "dividend_yield": "9.16%",
+    "dividend_rate": 5913,
+    "forward_dividend_rate": 18404,
+    "special_dividend": true,
+    "price_change_percent": "-6.07%",
+    "real_time_yield": "3.13%"
+  },
+  "삼성전자우": {
+    "price": 156000,
+    "dividend_yield": "11.16%",
+    "dividend_rate": 5914,
+    "forward_dividend_rate": 18404,
+    "special_dividend": true,
+    "price_change_percent": "-5.40%",
+    "real_time_yield": "3.79%"
+  },
+  "updated_at": "2026-12-05T04:11:07+00:00"
+}
